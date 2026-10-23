@@ -9,8 +9,8 @@
     "README.md"
   ],
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
+    "build": "node init && tsc",
+    "dev": "node init && tsc --watch",
     "test": "jest",
     "lint": "eslint src",
     "lint:fix": "eslint src --fix",
