@@ -4,9 +4,9 @@
   "description": "Basic Stellar DApp template for Galaxy DevKit",
   "main": "dist/index.js",
   "scripts": {
-    "dev": "next dev",
-    "build": "tsc",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && tsc",
+    "start": "node init && next start",
     "lint": "eslint src",
     "lint:fix": "eslint src --fix",
     "type-check": "tsc --noEmit",
