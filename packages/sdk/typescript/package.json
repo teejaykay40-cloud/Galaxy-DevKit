@@ -5,8 +5,8 @@
   "main": "dist/cjs/index.js",
   "types": "dist/cjs/index.d.ts",
   "scripts": {
-    "build": "node scripts/build.cjs",
-    "dev": "tsc --watch",
+    "build": "node init && node scripts/build.cjs",
+    "dev": "node init && tsc --watch",
     "test": "jest",
     "lint": "eslint src",
     "lint:fix": "eslint src --fix",

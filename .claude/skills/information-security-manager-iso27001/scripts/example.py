@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+import utils.transport
+import utils.session
 """
 Example helper script for information-security-manager-iso27001
 
